@@ -1,0 +1,29 @@
+<resources>
+
+    <string name="app_name">DDI_Camara</string>
+
+    <string name="titulo">Gestión de cámara</string>
+
+    <string name="menu1">Lector QR</string>
+
+    <string name="menu2">Tomar fotografía</string>
+
+    <string name="titulo1">Lector de códigos</string>
+
+    <string name="escanear">Escanear</string>
+
+    <string name="capturar">Capturar</string>
+
+    <string name="limpiar">Limpiar</string>
+
+    <string name="eliminar">Eliminar</string>
+
+    <string name="descripcion">Descripción</string>
+
+    <string name="res">Código leído</string>
+
+    <string name="titulo2">Tomar fotografía</string>
+
+    <string name="foto">Tomar fotografía</string>
+
+</resources>
