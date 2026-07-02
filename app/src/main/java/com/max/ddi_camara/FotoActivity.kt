@@ -70,6 +70,13 @@ class FotoActivity : AppCompatActivity() {
         }
 
         verificarPermisos()
+        previewView.post {
+            Toast.makeText(
+                this,
+                "${previewView.width} x ${previewView.height}",
+                Toast.LENGTH_LONG
+            ).show()
+        }
 
     }
 
@@ -120,6 +127,11 @@ class FotoActivity : AppCompatActivity() {
             val cameraProvider = cameraProviderFuture.get()
 
             val preview = Preview.Builder().build()
+            previewView.implementationMode =
+                PreviewView.ImplementationMode.COMPATIBLE
+
+            previewView.scaleType =
+                PreviewView.ScaleType.FILL_CENTER
 
             preview.surfaceProvider = previewView.surfaceProvider
 
@@ -338,7 +350,7 @@ class FotoActivity : AppCompatActivity() {
 
                             Toast.makeText(
                                 this,
-                                "Guardado:\n$uri",
+                                "Guardado:a\n$uri",
                                 Toast.LENGTH_LONG
                             ).show()
                         }
